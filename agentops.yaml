@@ -1,0 +1,10 @@
+version: 1
+agent: "support-bot:1"
+dataset: ./data/tickets.jsonl
+thresholds:
+  tool_call_accuracy: ">=0.8"
+  intent_resolution: ">=4"
+  task_adherence: ">=0.8"
+  coherence: ">=3"
+  fluency: ">=3"
+  avg_latency_seconds: "<=10"
